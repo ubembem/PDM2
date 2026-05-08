@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_flamengo"
+        android:icon="@drawable/ic_3g_foreground"
+        android:title="@string/flamengo" />
+    <item
+        android:id="@+id/nav_corinthians"
+        android:icon="@drawable/ic_4g_foreground"
+        android:title="@string/corinthians" />
+    <item
+        android:id="@+id/nav_goias"
+        android:icon="@drawable/ic_5g_foreground"
+        android:title="@string/goias" />
+</menu>

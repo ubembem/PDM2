@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="times_de_futebol">Times de Futebol</string>
+    <string name="escolha_seu_time">Escolha seu time</string>
+    <string name="flamengo_">Flamengo</string>
+    <string name="goias_">Góias</string>
+    <string name="corinthias">Corinthias</string>
+    <string name="corinthians_">Corinthians</string>
+</resources>

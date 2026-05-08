@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BroadCastReceiver2</string>
+    <string name="gerar_e_enviar">Gerar e enviar</string>
+    <string name="gerar_e_enviar_">gerar e enviar</string>
+</resources>

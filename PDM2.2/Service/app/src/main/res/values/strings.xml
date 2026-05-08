@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Service</string>
+    <string name="iniciar_musica">Iniciar Música</string>
+    <string name="parar_musica">Parar Música</string>
+</resources>

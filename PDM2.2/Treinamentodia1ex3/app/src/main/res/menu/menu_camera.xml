@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.pdm2.treinamentodia1ex3.CameraFragment">
+    <item
+        android:id="@+id/action_pegar_foto"
+        android:orderInCategory="100"
+        android:title="@string/pegar_foto"
+        android:icon="@drawable/ic_camera"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_mudar_camera"
+        android:orderInCategory="100"
+        android:title="@string/mudar_c_mera"
+        android:icon="@drawable/outline_change_circle_24"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_salvar"
+        android:orderInCategory="100"
+        android:title="@string/salvar"
+        android:icon="@drawable/ic_salvar"
+        app:showAsAction="never" />
+</menu>

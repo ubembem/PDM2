@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ol_mundo">Olá mundo!!</string>
+    <string name="alarme_disparou">Alarme disparou!</string>
+</resources>

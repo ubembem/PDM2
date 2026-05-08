@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="foto_da_c_mera">Foto da câmera</string>
+    <string name="c_mera">Câmera</string>
+    <string name="camera_fragment">Camera fragment</string>
+    <string name="pegar_foto">Pegar foto</string>
+    <string name="mudar_c_mera">Mudar câmera</string>
+    <string name="salvar">Salvar</string>
+</resources>

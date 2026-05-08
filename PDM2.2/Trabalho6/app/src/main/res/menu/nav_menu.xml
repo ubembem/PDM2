@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_lista_pessoas"
+        android:icon="@drawable/pessoas"
+        android:title="@string/lista_de_pessoas" />
+    <item
+        android:id="@+id/nav_nomeIdade"
+        android:icon="@drawable/idade"
+        android:title="@string/nome_e_idade" />
+    <item
+        android:id="@+id/nav_imc"
+        android:icon="@drawable/imc"
+        android:title="@string/imc" />
+</menu>

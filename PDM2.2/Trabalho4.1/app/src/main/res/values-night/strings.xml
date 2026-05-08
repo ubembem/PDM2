@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lista_de_alunos">Lista de alunos</string>
+    <string name="resultado">Resultado:</string>
+    <string name="nota_m_dia_da_turma">Nota média da turma</string>
+    <string name="imagem_da_lista">Imagem da Lista</string>
+    <string name="imagem_do_status">Imagem do status</string>
+    <string name="imagem_da_m_dia">Imagem da média</string>
+    <string name="ifto_instituto_federal_do_tocantins">IFTO - Instituto Federal do Tocantins</string>
+    <string name="boletins">Boletins</string>
+    <string name="lista_de_alunos_">Lista de alunos</string>
+    <string name="status">Status</string>
+    <string name="media_da_turma">Média da turma</string>
+    <string name="imagem_do_cabe_alho">Imagem do cabeçalho</string>
+    <string name="idade">Idade</string>
+    <string name="notas">Notas:</string>
+    <string name="presen_as">Presenças:</string>
+    <string name="idade_">Idade:</string>
+    <string name="notas_">Notas:</string>
+    <string name="presencas_">Presenças:</string>
+    <string name="carregando_media">Carregando média...</string>
+    <string name="lista_status_dos_alunos">Lista STATUS dos alunos</string>
+    <string name="lista_de_alunos_baixada">Lista de alunos baixada</string>
+</resources>

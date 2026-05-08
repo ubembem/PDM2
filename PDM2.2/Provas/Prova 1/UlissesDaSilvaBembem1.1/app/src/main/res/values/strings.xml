@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">UlissesDaSilvaBembem</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="consulta_por_number">Consulta por número</string>
+    <string name="lista_geral">Lista geral</string>
+    <string name="consultar">Consultar</string>
+    <string name="ulisses_da_silva_bembem">Ulisses da Silva Bembem</string>
+    <string name="prova_1_de_programacao_para_dispositivo_moveis_ii">Prova 1 de Programação para Dispositivo Móveis II</string>
+    <string name="lista_geral_dos_alunos">Lista geral dos alunos</string>
+    <string name="digite_o_numero_do_aluno_1_a_6">Digite o número do aluno (1 a 6)</string>
+    <string name="id">ID:</string>
+    <string name="nome">Nome:</string>
+    <string name="quantidade_de_tentativas">Quantidade de tentativas:</string>
+    <string name="respostas">Respostas:</string>
+    <string name="solucao">Solução:</string>
+    <string name="percentual_de_acerto">Percentual de acerto:</string>
+    <string name="porcentagem">%</string>
+    <string name="sem_retorno">Nenhum dado encontrado!</string>
+    <string name="estatistica_da_turma">Estatística da turma</string>
+</resources>

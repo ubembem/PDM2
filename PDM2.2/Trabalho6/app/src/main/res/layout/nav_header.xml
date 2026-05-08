@@ -1,0 +1,32 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/azulClaro">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/imagem_cabecalho"
+        android:src="@drawable/app6" />
+
+    <TextView
+        android:id="@+id/header_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/ifto_instituto_federal_do_tocantins"
+        android:textColor="@color/laranjado"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/header_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Indice_de_massa_corporal"
+        android:textStyle="bold"
+        android:textColor="@color/laranjado"
+        android:textSize="16sp" />
+</LinearLayout>
+

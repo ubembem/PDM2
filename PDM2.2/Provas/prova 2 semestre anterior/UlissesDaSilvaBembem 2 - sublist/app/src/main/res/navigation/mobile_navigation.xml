@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.prova2.ulissesdasilvabembem.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_new_list"
+        android:name="com.prova2.ulissesdasilvabembem.ui.newList.NewListFragment"
+        android:label="@string/nova_lista"
+        tools:layout="@layout/fragment_new_list" />
+
+    <fragment
+        android:id="@+id/nav_sublista"
+        android:name="com.prova2.ulissesdasilvabembem.ui.sublista.SubListaFragment"
+        android:label="@string/sublista"
+        tools:layout="@layout/fragment_sublista" />
+
+    <fragment
+        android:id="@+id/nav_jogar"
+        android:name="com.prova2.ulissesdasilvabembem.ui.jogo.JogoFragment"
+        android:label="@string/jogar"
+        tools:layout="@layout/fragment_jogo" />
+
+    <fragment
+        android:id="@+id/nav_resultado"
+        android:name="com.prova2.ulissesdasilvabembem.ui.resultado.FragmentResultado"
+        android:label="Resultado"
+        tools:layout="@layout/fragment_resultado" />
+
+</navigation>

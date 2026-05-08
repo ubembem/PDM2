@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/ListaFragment">
+
+    <fragment
+        android:id="@+id/ListaFragment"
+        android:name="com.pdm2.prova1treino.view.ListaFragment"
+        android:label="@string/lista_fragment"
+        tools:layout="@layout/fragment_lista_geral">
+
+        <action
+            android:id="@+id/action_FirstFragment_to_SecondFragment"
+            app:destination="@id/SecondFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/SecondFragment"
+        android:name="com.pdm2.prova1treino.view.ConsultaFragment"
+        android:label="@string/second_fragment_label"
+        tools:layout="@layout/fragment_consulta_por_numero">
+
+        <action
+            android:id="@+id/action_SecondFragment_to_FirstFragment"
+            app:destination="@id/ListaFragment" />
+    </fragment>
+</navigation>

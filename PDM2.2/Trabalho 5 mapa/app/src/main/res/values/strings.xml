@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MapaAula2</string>
+    <string name="coordenadas">Coordenadas:</string>
+    <string name="localiza_o_atual">Localização atual:</string>
+    <string name="criar_novo_marcador">Criar novo marcador</string>
+    <string name="salvar_novo_local">Salvar novo local</string>
+    <string name="localizacao_atual">Localização atual:</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lista_de_pessoas">Lista de pessoas</string>
+    <string name="nome_e_idade">Nome e idade</string>
+    <string name="imc">IMC</string>
+    <string name="imagem_cabecalho">Imagem cabeçalho</string>
+    <string name="Indice_de_massa_corporal">Índice de massa corporal</string>
+    <string name="ifto_instituto_federal_do_tocantins">IFTO - Instituto Federal do Tocantins</string>
+    <string name="idade">Idade:</string>
+    <string name="peso">Peso:</string>
+    <string name="altura">Altura:</string>
+    <string name="lista_com_os_respectivos_imc">Lista com os respectivos IMC</string>
+    <string name="imagem_tela_imc">Imagem tela imc</string>
+    <string name="ano_de_nascimento">Ano de nascimento</string>
+    <string name="imagem_tela_nome_idade">Imagem tela nome idade</string>
+    <string name="lista_com_os_nome_e_idades">Lista com os nome e idades.</string>
+    <string name="imagem_da_tela_pessoas_baixadas">Imagem da tela pessoas baixadas</string>
+    <string name="lista_de_dados_baixados">Lista de dados baixados</string>
+    <string name="categoria">Categoria:</string>
+    <string name="android">Android</string>
+    <string name="maior_e_menor_idade">Maior e menor idade</string>
+    <string name="item_2">Item 2</string>
+    <string name="valor_inicial_imc">0.00</string>
+    <string name="kg_m">kg/m²</string>
+    <string name="media_geral_do_imc">Média geral do IMC</string>
+    <string name="pessoa_mais_velha">Pessoa mais velha:</string>
+    <string name="maior_idade">Maior idade</string>
+    <string name="menor_idade">Menor idade</string>
+    <string name="media_geral_imc">Média geral IMC</string>
+</resources>

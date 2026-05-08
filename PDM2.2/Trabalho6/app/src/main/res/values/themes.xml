@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Trabalho6" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. Testando essas cores para o app-->
+         <item name="colorPrimary">@color/roxo</item>
+         <item name="colorPrimaryVariant">@color/azulQuaseRoxo</item>
+         <item name="colorOnPrimary">@color/white</item>
+         <item name="colorSecondary">@color/laranjado</item>
+         <item name="colorSecondaryVariant">@color/turquesa</item>
+         <item name="colorOnSecondary">@color/verdeBrilhante</item>
+
+    </style>
+
+    <style name="Theme.Trabalho6" parent="Base.Theme.Trabalho6" />
+</resources>

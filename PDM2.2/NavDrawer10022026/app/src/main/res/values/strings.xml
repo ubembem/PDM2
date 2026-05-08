@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">NavDrawer10022026</string>
+    <string name="navigation_drawer_open">Abrir menu</string>
+    <string name="navigation_drawer_close">Fechar menu</string>
+    <string name="flamengo">Flamengo</string>
+    <string name="corinthians">Corinthians</string>
+    <string name="goias">Goiás</string>
+    <string name="times_de_futebol">Times de Futebol</string>
+    <string name="escolha_seu_time">Escolha seu time</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="flamengo_">Flamengo</string>
+    <string name="goias_">Góias</string>
+    <string name="corinthias">Corinthias</string>
+    <string name="corinthians_">Corinthians</string>
+</resources>

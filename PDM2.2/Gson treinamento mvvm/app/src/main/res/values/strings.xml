@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Gson-aula1</string>
+    <string name="digite_seu_nome_">Digite seu Nome</string>
+    <string name="digite_a_disciplina">Digite a Disciplina</string>
+    <string name="digite_a_nota">Digite a Nota</string>
+    <string name="adicionar">Adicionar</string>
+    <string name="gerar_json">Gerar JSON</string>
+    <string name="consumir">Consumir</string>
+    <string name="resultado_aparecer_aqui">Resultado aparecerá aqui</string>
+</resources>

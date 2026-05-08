@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="media_de_idades">Média de idades:</string>
+    <string name="alunos_aprovados">Alunos aprovados:</string>
+    <string name="media_de_idade_da_turma">Média de idade da turma</string>
+    <string name="alunos">Alunos:</string>
+    <string name="verificar_alunos_aprovados">Verificar alunos aprovados</string>
+</resources>

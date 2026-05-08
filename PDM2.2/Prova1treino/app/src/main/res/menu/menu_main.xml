@@ -1,0 +1,15 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.pdm2.prova1treino.view.MainActivity">
+    <item
+        android:id="@+id/action_mapa"
+        android:orderInCategory="100"
+        android:title="@string/mapa"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_media_de_acertos"
+        android:orderInCategory="100"
+        android:title="@string/acertos_por_tentativa"
+        app:showAsAction="never" />
+</menu>

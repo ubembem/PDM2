@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">UlissesDaSilvaBembem</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="nova_lista">Nova lista</string>
+    <string name="ulisses_da_silva_bembem">Ulisses da Silva Bembem</string>
+    <string name="prova_2_programacao_para_dispositivos_moveis_2">Prova 2 - Programação para Dispositivos Móveis 2</string>
+    <string name="nome">Nome</string>
+    <string name="id_000">ID: 000</string>
+    <string name="selecione_a_quantidade_de_personagens">Selecione a quantidade de personagens:</string>
+    <string name="gerar_sublista">Gerar sublista</string>
+    <string name="digite_o_tamanho_da_nova_lista">Digite o tamanho da nova lista</string>
+    <string name="sublista">Sublista</string>
+    <string name="sublista_gerada">Sublista gerada</string>
+    <string name="sublista_">SubLista</string>
+    <string name="nova_lista_">Nova lista</string>
+    <string name="jogar">Jogar</string>
+    <string name="digite_seu_nome">Digite seu nome:</string>
+    <string name="selecione_dois_valores_para_escolher_dois_personagens">Selecione dois valores para escolher dois personagens!</string>
+    <string name="jogar_">Jogar</string>
+    <string name="personagem_1">Personagem 1</string>
+    <string name="personagem_2">Personagem 2</string>
+    <string name="personagem_1_">Personagem 1</string>
+    <string name="jogar__">Jogar</string>
+    <string name="resultado">Resultado</string>
+    <string name="resultado_">resultado</string>
+</resources>

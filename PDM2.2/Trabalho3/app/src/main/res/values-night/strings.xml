@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ver_aprovados">Ver aprovados</string>
+    <string name="idade">Idade:</string>
+    <string name="status">Status:</string>
+    <string name="notas">Notas:</string>
+    <string name="presencas">Presenças:</string>
+    <string name="lista_de_estudantes">Lista de estudantes</string>
+    <string name="idade_">Idade:</string>
+    <string name="notas_">Notas:</string>
+    <string name="presencas_">Presenças:</string>
+</resources>

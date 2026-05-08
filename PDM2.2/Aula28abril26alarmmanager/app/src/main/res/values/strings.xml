@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Aula28abril26 alarm manager</string>
+    <string name="v_rias_vezes">Várias vezes</string>
+    <string name="uma_vez">Uma vez</string>
+    <string name="ol_mundo">Olá mundo!!</string>
+    <string name="alarme_disparou">Alarme disparou!</string>
+</resources>

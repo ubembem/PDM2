@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_lista_alunos"
+        android:icon="@drawable/listatrab4"
+        android:title="@string/lista_de_alunos_" />
+    <item
+        android:id="@+id/nav_status"
+        android:icon="@drawable/checktrab4"
+        android:title="@string/status" />
+    <item
+        android:id="@+id/nav_media"
+        android:icon="@drawable/notatrab4"
+        android:title="@string/media_da_turma" />
+</menu>

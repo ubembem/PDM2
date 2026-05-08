@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_menu_camera"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_new_list"
+            android:icon="@drawable/ic_menu_gallery"
+            android:title="@string/nova_lista_" />
+        <item
+            android:id="@+id/nav_sublista"
+            android:icon="@drawable/ic_menu_slideshow"
+            android:title="@string/sublista_" />
+        <item
+            android:id="@+id/nav_jogar"
+            android:icon="@drawable/playstore"
+            android:title="@string/jogar__" />
+        <item
+            android:id="@+id/nav_resultado"
+            android:icon="@drawable/castle"
+            android:title="@string/resultado_" />
+    </group>
+</menu>

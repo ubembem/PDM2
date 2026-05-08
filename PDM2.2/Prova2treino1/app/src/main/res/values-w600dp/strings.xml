@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="personagens">Personagens</string>
+    <string name="imagem_do_personagem">Imagem do personagem</string>
+    <string name="id">Id:</string>
+    <string name="menu_sub_lista">Sub-lista</string>
+    <string name="sublista">Sublista</string>
+    <string name="digite_um_valor_para_gerar_uma_nova_lista_de_personagens">Digite um valor para gerar uma nova lista de personagens.</string>
+    <string name="gerar">Gerar</string>
+</resources>

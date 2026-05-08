@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mapa">Mapa</string>
+    <string name="acertos_por_tentativa">Acertos por tentativa</string>
+    <string name="lista_fragment">Lista Fragment</string>
+</resources>
