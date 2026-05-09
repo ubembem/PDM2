@@ -1,50 +1,63 @@
 package com.pdm2.prova2treino1.model;
 
+import android.os.Parcel;
+import android.os.Parcelable;
+
+import androidx.room.ColumnInfo;
+import androidx.room.Entity;
+import androidx.room.Ignore;
+import androidx.room.PrimaryKey;
+
 import java.util.List;
 import com.google.gson.annotations.Expose;
 import com.google.gson.annotations.SerializedName;
+import com.pdm2.prova2treino1.helper.Calcular;
 
-public class Personagem {
-
+@Entity
+public class Personagem implements Parcelable {
+    @PrimaryKey
     @SerializedName("_id")
     @Expose
     private Integer id;
     @SerializedName("films")
     @Expose
-    //@Ignore
+    @Ignore
     private List<String> films;
     @SerializedName("shortFilms")
     @Expose
-//    @Ignore
+    @Ignore
     private List<String> shortFilms;
     @SerializedName("tvShows")
     @Expose
-//    @Ignore
+    @Ignore
     private List<String> tvShows;
     @SerializedName("videoGames")
     @Expose
-//    @Ignore
+    @Ignore
     private List<String> videoGames;
     @SerializedName("parkAttractions")
     @Expose
-//    @Ignore
+    @Ignore
     private List<String> parkAttractions;
     @SerializedName("allies")
     @Expose
-//    @Ignore
+    @Ignore
     private List<Object> allies;
     @SerializedName("enemies")
     @Expose
-//    @Ignore
+    @Ignore
     private List<Object> enemies;
     @SerializedName("name")
     @Expose
+    @ColumnInfo(name = "name")
     private String name;
     @SerializedName("imageUrl")
     @Expose
+    @ColumnInfo(name = "imageUrl")
     private String imageUrl;
     @SerializedName("url")
     @Expose
+    @ColumnInfo(name = "url")
     private String url;
 
     /**
@@ -67,6 +80,40 @@ public class Personagem {
         this.name = name;
         this.imageUrl = imageUrl;
         this.url = url;
+    }
+
+    protected Personagem(Parcel in) {
+        id = in.readInt();
+        name = in.readString();
+        imageUrl = in.readString();
+        url = in.readString();
+    }
+
+    public static final Creator<Personagem> CREATOR = new Creator<Personagem>() {
+        @Override
+        public Personagem createFromParcel(Parcel in) {
+            return new Personagem(in);
+        }
+        @Override
+        public Personagem[] newArray(int size) {
+            return new Personagem[size];
+        }
+    };
+
+    @Override
+    public String toString() {
+        return id + " - " + name;
+    }
+    @Override
+    public int describeContents() {
+        return 0;
+    }
+    @Override
+    public void writeToParcel(Parcel parcel, int flags) {
+        parcel.writeInt(id);
+        parcel.writeString(name);
+        parcel.writeString(imageUrl);
+        parcel.writeString(url);
     }
 
     public Integer getId() {
@@ -157,4 +204,7 @@ public class Personagem {
         this.url = url;
     }
 
+    public int getPower() {
+        return Calcular.calcularPoder(name);
+    }
 }

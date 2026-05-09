@@ -69,27 +69,28 @@ public class MainActivity extends AppCompatActivity {
     private void obterDados() {
         PersonagemBanco pb = new PersonagemBanco(getApplication());
         Toast.makeText(getApplicationContext(), "Download começando...", Toast.LENGTH_SHORT).show();
-        ExecutorService executorService = Executors.newSingleThreadExecutor();
-        Handler mainHandler = new Handler(Looper.getMainLooper());
+        try (ExecutorService executorService = Executors.newSingleThreadExecutor()) {
+            Handler mainHandler = new Handler(Looper.getMainLooper());
 
-        executorService.execute(() -> {
-            try {
-                Conexao conexao = new Conexao();
-                String json = new Conversao().converter(conexao.obterRespostaHTTP(URL));
+            executorService.execute(() -> {
+                try {
+                    Conexao conexao = new Conexao();
+                    String json = new Conversao().converter(conexao.obterRespostaHTTP(URL));
 
-                if (json != null) {
-                    Dados dadosObjeto = new Gson().fromJson(json, Dados.class);
-                    List<Personagem> personagensApi = dadosObjeto.getPersonagem();
+                    if (json != null) {
+                        Dados dadosObjeto = new Gson().fromJson(json, Dados.class);
+                        List<Personagem> personagensApi = dadosObjeto.getPersonagem();
 
-                    pb.salvarNoBanco(personagensApi);
+                        pb.salvarNoBanco(personagensApi);
 
-                    mainHandler.post(() -> {
-                        Toast.makeText(this, "Dados sincronizados!", Toast.LENGTH_SHORT).show();
-                    });
+                        mainHandler.post(() -> {
+                            Toast.makeText(this, "Dados sincronizados!", Toast.LENGTH_SHORT).show();
+                        });
+                    }
+                } catch (Exception e) {
+                    e.printStackTrace();
                 }
-            } catch (Exception e) {
-                e.printStackTrace();
-            }
-        });
+            });
+        }
     }
 }

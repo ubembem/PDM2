@@ -29,4 +29,10 @@
     <string name="sublista">Sublista</string>
     <string name="digite_um_valor_para_gerar_uma_nova_lista_de_personagens">Digite um valor para gerar uma nova lista de personagens.</string>
     <string name="gerar">Gerar</string>
+    <string name="escolha_duas_personagem_para_jogar">Escolha duas personagem para jogar</string>
+    <string name="personagem_1">Personagem 1</string>
+    <string name="persongem_2">Persongem 2</string>
+    <string name="jogar">Jogar</string>
+    <string name="poder">Poder:</string>
+    <string name="menu_jogar">Jogar</string>
 </resources>

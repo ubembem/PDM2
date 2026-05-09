@@ -17,9 +17,15 @@
         android:label="@string/menu_sub_lista"
         tools:layout="@layout/fragment_sublista" />
 
+<!--    <fragment-->
+<!--        android:id="@+id/nav_settings"-->
+<!--        android:name="com.pdm2.prova2treino1.ui.settings.SettingsFragment"-->
+<!--        android:label="@string/menu_settings"-->
+<!--        tools:layout="@layout/fragment_settings" />-->
+
     <fragment
-        android:id="@+id/nav_settings"
-        android:name="com.pdm2.prova2treino1.ui.settings.SettingsFragment"
-        android:label="@string/menu_settings"
-        tools:layout="@layout/fragment_settings" />
+        android:id="@+id/nav_jogo"
+        android:name="com.pdm2.prova2treino1.ui.jogo.JogoFragment"
+        android:label="@string/menu_jogar"
+        tools:layout="@layout/fragment_jogo" />
 </navigation>
