@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="selecione_o_horario_em_que_os_dados_devam_ser_baixados">Selecione o horário em que os dados devam ser baixados!!</string>
+    <string name="definir">DEFINIR</string>
+    <string name="salvar_lista_no_banco">SALVAR LISTA NO BANCO</string>
+    <string name="salvar_no_banco">Salvar no banco</string>
+    <string name="lista_de_pessoas">Lista de pessoas</string>
+</resources>

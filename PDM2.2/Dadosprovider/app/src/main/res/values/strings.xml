@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Dados provider</string>
+    <string name="adicionar_contato">Adicionar Contato</string>
+    <string name="mostrar_contatos">Mostrar Contatos</string>
+</resources>

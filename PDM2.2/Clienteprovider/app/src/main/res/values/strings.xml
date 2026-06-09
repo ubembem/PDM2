@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Cliente provider</string>
+    <string name="mostrar_contatos">Mostrar Contatos</string>
+</resources>

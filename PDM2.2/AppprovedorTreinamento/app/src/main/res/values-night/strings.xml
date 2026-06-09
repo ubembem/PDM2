@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bt_adicionar_contato">Adicionar contato</string>
+    <string name="bt_mostrar_contatos">Mostrar contatos</string>
+    <string name="tv_banco_rodando">Banco rodando!</string>
+</resources>

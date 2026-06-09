@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">App Cliente Provider Treinamento</string>
+    <string name="bt_adicionar_contato">Adicionar contato</string>
+    <string name="bt_mostrar_contatos">Mostrar contatos</string>
+</resources>

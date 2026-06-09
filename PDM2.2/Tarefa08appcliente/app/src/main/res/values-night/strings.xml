@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="exibir_contatos">Exibir contatos</string>
+    <string name="adicionar_contato">Adicionar contato</string>
+    <string name="nome">Nome</string>
+    <string name="telefone">Telefone</string>
+    <string name="confirmar">Confirmar</string>
+    <string name="cancelar">Cancelar</string>
+</resources>

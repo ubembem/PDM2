@@ -53,5 +53,28 @@
         android:layout_gravity="center"
         app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
         tools:context=".ui.jogo.JogoFragment" />
-
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="horizontal"
+        android:paddingTop="20dp">
+        <TextView
+            android:id="@+id/tvVencedorAnuncio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:text="@string/o_vencedor_da_batalha_foi"
+            android:textSize="20sp" />
+            />
+        <EditText
+            android:layout_marginStart="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/editTextVencedor"
+            android:textColor="@color/verde"
+            android:textStyle="bold"
+            android:visibility="gone"
+            />
+    </LinearLayout>
 </LinearLayout>

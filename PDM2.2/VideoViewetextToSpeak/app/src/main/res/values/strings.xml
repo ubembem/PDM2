@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">VideoView e textToSpeak</string>
+    <string name="digite_seu_nome">Digite seu nome</string>
+    <string name="pr_ximo">próximo</string>
+    <string name="play">play</string>
+    <string name="pause">pause</string>
+    <string name="stop">stop</string>
+</resources>

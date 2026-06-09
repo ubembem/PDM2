@@ -13,4 +13,5 @@
     <string name="jogar">Jogar</string>
     <string name="poder">Poder:</string>
     <string name="menu_jogar">Jogar</string>
+    <string name="o_vencedor_da_batalha_foi">O vencedor da batalha foi:</string>
 </resources>

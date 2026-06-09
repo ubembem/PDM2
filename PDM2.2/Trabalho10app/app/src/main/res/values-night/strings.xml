@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="resumo1">Resumo1</string>
+    <string name="resumo_1">Resumo 1</string>
+    <string name="resumo_2">Resumo 2</string>
+    <string name="resumo_3">Resumo 3</string>
+    <string name="imagem_do_floatingbutton">TODO</string>
+    <string name="imagem">Imagem</string>
+    <string name="programacao_para_dispositivos_moveis_ii">Programaçao para dispositivos móveis II</string>
+    <string name="resumo_dos_videos_da_aula_remota">Resumo dos vídeos da aula remota</string>
+</resources>

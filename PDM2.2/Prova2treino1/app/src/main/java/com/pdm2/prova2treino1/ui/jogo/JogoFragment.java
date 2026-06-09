@@ -1,6 +1,8 @@
 package com.pdm2.prova2treino1.ui.jogo;
 
-import android.app.Notification;
+
+import static android.view.View.VISIBLE;
+
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -15,7 +17,9 @@ import androidx.recyclerview.widget.GridLayoutManager;
 import com.pdm2.prova2treino1.SharedViewModel;
 import com.pdm2.prova2treino1.adapter.PersonagemJogoAdapter;
 import com.pdm2.prova2treino1.databinding.FragmentJogoBinding;
+import com.pdm2.prova2treino1.model.Personagem;
 
+import java.util.List;
 import java.util.Objects;
 
 public class JogoFragment extends Fragment {
@@ -40,14 +44,16 @@ public class JogoFragment extends Fragment {
                 if(binding.editTextPersonagem1.getText().toString().isEmpty() || binding.editTextPersonagem2.getText().toString().isEmpty()){
                     Toast.makeText(getContext(), "Digite um valor para os dois personagens!", Toast.LENGTH_SHORT).show();
                 }else{
-                    personagem1 = Integer.parseInt(binding.editTextPersonagem1.getText().toString());
-                    personagem2 = Integer.parseInt(binding.editTextPersonagem2.getText().toString());
-                    if(personagem1 > 0 && personagem1 <= Objects.requireNonNull(sharedViewModel.getLista().getValue()).size() && personagem2 > 0 && personagem2 <= Objects.requireNonNull(sharedViewModel.getLista().getValue()).size()){
-                        sharedViewModel.gerarSubListaJogo(personagem1, personagem2);
-                    }else{
-                        Toast.makeText(getContext(), "Digite um valor válido entre 0 e " + Objects.requireNonNull(sharedViewModel.getLista().getValue()).size(), Toast.LENGTH_SHORT).show();
+                    List<Personagem> listaTemp = sharedViewModel.getLista().getValue();
+                    if(listaTemp != null && !listaTemp.isEmpty()){
+                        personagem1 = Integer.parseInt(binding.editTextPersonagem1.getText().toString());
+                        personagem2 = Integer.parseInt(binding.editTextPersonagem2.getText().toString());
+                        if(personagem1 > 0 && personagem1 <= listaTemp.size() && personagem2 > 0 && personagem2 <= listaTemp.size()){
+                            sharedViewModel.gerarSubListaJogo(personagem1, personagem2);
+                        }else{
+                            Toast.makeText(getContext(), "Digite um valor válido entre 0 e " + listaTemp.size(), Toast.LENGTH_SHORT).show();
+                        }
                     }
-
                 }
             }
         });
@@ -55,6 +61,15 @@ public class JogoFragment extends Fragment {
         sharedViewModel.getSublistaJogo().observe(getViewLifecycleOwner(), itens -> {
             if(itens != null) {
                 adapter.atualizarLista(itens);
+                if(itens.get(0).getPower() > itens.get(1).getPower()){
+                    binding.tvVencedorAnuncio.setVisibility(VISIBLE);
+                    binding.editTextVencedor.setVisibility(VISIBLE);
+                    binding.editTextVencedor.setText(itens.get(0).getName());
+                }else{
+                    binding.tvVencedorAnuncio.setVisibility(VISIBLE);
+                    binding.editTextVencedor.setVisibility(VISIBLE);
+                    binding.editTextVencedor.setText(itens.get(1).getName());
+                }
             }
         });
 
